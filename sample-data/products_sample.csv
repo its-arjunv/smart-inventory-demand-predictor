@@ -1,0 +1,9 @@
+productId,name,category,currentStock,minStock,unitPrice,supplierName
+PRD-001,"Basmati Rice, 5kg",Grains,8,10,540.00,Shree Agro Traders
+PRD-002,Whole Wheat Flour 10kg,Grains,0,8,420.00,Shree Agro Traders
+PRD-003,Toned Milk 1L,Dairy,18,12,62.00,FreshDairy Co
+PRD-004,Sunflower Cooking Oil 1L,Oils,24,10,145.50,Golden Drop Mills
+PRD-005,Assam Tea Powder 500g,Beverages,45,10,230.00,Valley Leaf Supply
+PRD-006,Refined Sugar 1kg,Staples,12,15,48.00,SweetHarvest Dist
+PRD-007,Stainless Steel Thermos,Homeware,14,5,650.00,Metro Home Goods
+PRD-008,AA Alkaline Batteries (4-Pack),Electronics,6,8,95.00,PowerCell Distributors

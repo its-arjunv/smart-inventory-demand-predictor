@@ -1,0 +1,11 @@
+# Copy this file to config/db.properties and fill in your local MySQL credentials.
+# config/db.properties is listed in .gitignore so passwords are NEVER committed to GitHub.
+#
+# Alternatively, you can set environment variables instead of using this file:
+#   SMART_INVENTORY_DB_URL
+#   SMART_INVENTORY_DB_USER
+#   SMART_INVENTORY_DB_PASSWORD
+
+db.url=jdbc:mysql://localhost:3306/smart_inventory_db?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC
+db.user=root
+db.password=YOUR_MYSQL_PASSWORD_HERE

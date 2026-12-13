@@ -1,0 +1,23 @@
+# Compiled bytecode & Maven build output
+out/
+target/
+*.class
+
+# Local database credentials (NEVER commit real MySQL passwords to GitHub)
+config/db.properties
+
+# Local runtime snapshots, temp files, exports, and backups
+data/*.tmp
+data/*_snapshot.csv
+exports/*.csv
+backups/
+
+# Optional local JDBC driver JARs
+lib/*.jar
+
+# IDE and OS files
+.vscode/
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
